@@ -20,7 +20,9 @@ use Netresearch\Sdk\CentralStation\Model\Address;
  * @license Netresearch https://www.netresearch.de
  * @link    https://www.netresearch.de
  *
- * @extends AbstractCollection<int, Address>
+ * @template TValue of Address = Address
+ *
+ * @extends AbstractCollection<int, TValue>
  */
 class AddressCollection extends AbstractCollection
 {
@@ -31,7 +33,6 @@ class AddressCollection extends AbstractCollection
      */
     public function getByType(string $type): ?Address
     {
-        /** @var Address $address */
         foreach ($this as $address) {
             if ($address->type === $type) {
                 return $address;

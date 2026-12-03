@@ -20,7 +20,9 @@ use Netresearch\Sdk\CentralStation\Model\CustomField;
  * @license Netresearch https://www.netresearch.de
  * @link    https://www.netresearch.de
  *
- * @extends AbstractCollection<int, CustomField>
+ * @template TValue of CustomField = CustomField
+ *
+ * @extends AbstractCollection<int, TValue>
  */
 class CustomFieldCollection extends AbstractCollection
 {

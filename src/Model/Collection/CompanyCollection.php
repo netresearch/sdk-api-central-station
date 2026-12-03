@@ -20,7 +20,9 @@ use Netresearch\Sdk\CentralStation\Model\Company;
  * @license Netresearch https://www.netresearch.de
  * @link    https://www.netresearch.de
  *
- * @extends AbstractCollection<int, Company>
+ * @template TValue of Company = Company
+ *
+ * @extends AbstractCollection<int, TValue>
  */
 class CompanyCollection extends AbstractCollection
 {

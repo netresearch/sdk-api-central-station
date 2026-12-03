@@ -20,7 +20,9 @@ use Netresearch\Sdk\CentralStation\Model\ContactDetail;
  * @license Netresearch https://www.netresearch.de
  * @link    https://www.netresearch.de
  *
- * @extends AbstractCollection<int, ContactDetail>
+ * @template TValue of ContactDetail = ContactDetail
+ *
+ * @extends AbstractCollection<int, TValue>
  */
 class ContactDetailCollection extends AbstractCollection
 {
@@ -31,7 +33,6 @@ class ContactDetailCollection extends AbstractCollection
      */
     public function getByContactType(string $contactType): ?ContactDetail
     {
-        /** @var ContactDetail $contactDetail */
         foreach ($this as $contactDetail) {
             if ($contactDetail->contactType === $contactType) {
                 return $contactDetail;

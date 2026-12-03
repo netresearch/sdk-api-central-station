@@ -20,7 +20,9 @@ use Netresearch\Sdk\CentralStation\Model\Position;
  * @license Netresearch https://www.netresearch.de
  * @link    https://www.netresearch.de
  *
- * @extends AbstractCollection<int, Position>
+ * @template TValue of Position = Position
+ *
+ * @extends AbstractCollection<int, TValue>
  */
 class PositionCollection extends AbstractCollection
 {
