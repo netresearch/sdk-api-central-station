@@ -21,9 +21,9 @@ use Netresearch\Sdk\CentralStation\Validator\Companies\Tags\CreateValidator;
 /**
  * The request builder to create a valid "create" request.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  *
  * @api
  */

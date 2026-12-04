@@ -29,9 +29,9 @@ use Netresearch\Sdk\CentralStation\Request\RequestInterface;
  *     POST   https://<BASE-URL>/api/protocols/<PROTOCOL-ID>/attachments
  *     DELETE https://<BASE-URL>/api/protocols/<PROTOCOL-ID>/attachments/<ATTACHMENT-ID>
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  *
  * @api
  *

@@ -20,9 +20,9 @@ use Netresearch\Sdk\CentralStation\Model\CalendarEvent;
  * This is only used in "index" requests, because in this case, the API returns a list of
  * objects with sub objects, for whatever reason.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  *
  * @ReplaceProperty("calendarEvent", replaces="cal_event")
  */

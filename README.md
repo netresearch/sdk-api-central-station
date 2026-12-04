@@ -1,6 +1,6 @@
-[![Latest version](https://img.shields.io/github/v/release/netresearch/sdk-api-central-station?sort=semver)](https://github.com/netresearch/sdk-api-central-station/releases/latest)
-[![License](https://img.shields.io/github/license/netresearch/sdk-api-central-station)](https://github.com/netresearch/sdk-api-central-station/blob/main/LICENSE)
-[![CI](https://github.com/netresearch/sdk-api-central-station/actions/workflows/ci.yml/badge.svg)](https://github.com/netresearch/sdk-api-central-station/actions/workflows/ci.yml)
+[![Latest version](https://img.shields.io/github/v/release/lufox-digital/sdk-api-central-station?sort=semver)](https://github.com/lufox-digital/sdk-api-central-station/releases/latest)
+[![License](https://img.shields.io/github/license/lufox-digital/sdk-api-central-station)](https://github.com/lufox-digital/sdk-api-central-station/blob/main/LICENSE)
+[![CI](https://github.com/lufox-digital/sdk-api-central-station/actions/workflows/ci.yml/badge.svg)](https://github.com/lufox-digital/sdk-api-central-station/actions/workflows/ci.yml)
 
 
 # Central Station API

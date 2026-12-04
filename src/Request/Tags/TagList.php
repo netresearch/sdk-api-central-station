@@ -22,9 +22,9 @@ use Netresearch\Sdk\CentralStation\Request\Traits\SortTrait;
  * TODO Keywords as a part of namespace are only allowed since PHP 8.0, so for the meanwhile this class
  *      is named "TagList" instead of "List"
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de/
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  */
 class TagList implements PaginationRequestInterface, SortRequestInterface
 {

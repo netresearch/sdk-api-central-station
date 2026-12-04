@@ -17,9 +17,9 @@ use Netresearch\Sdk\CentralStation\RequestBuilder\PaginationRequestBuilderInterf
 /**
  * Trait providing methods to add pagination options to request builder.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  */
 trait PaginationTrait
 {

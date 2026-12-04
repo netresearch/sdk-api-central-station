@@ -15,9 +15,9 @@ namespace Netresearch\Sdk\CentralStation\RequestBuilder;
  * An abstract request builder for "create" requests, providing the contact
  * detail methods shared by the entity-specific create builders.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  */
 abstract class AbstractCreateRequestBuilder extends AbstractRequestBuilder
 {
