@@ -42,9 +42,9 @@ use Netresearch\Sdk\CentralStation\Request\People\Stats as StatsRequest;
  *     GET    https://<BASE-URL>/api/people/stats
  *     POST   https://<BASE-URL>/api/people/merge
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  *
  * @api
  *

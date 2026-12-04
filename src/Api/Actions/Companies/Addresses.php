@@ -29,9 +29,9 @@ use Netresearch\Sdk\CentralStation\Request\Companies\Addresses\Create as CreateR
  *     PUT    https://<BASE-URL>/api/companies/<COMPANY-ID>/addrs/<ADDRESS-ID>
  *     DELETE https://<BASE-URL>/api/companies/<COMPANY-ID>/addrs/<ADDRESS-ID>
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  *
  * @api
  *

@@ -17,9 +17,9 @@ use Netresearch\Sdk\CentralStation\Model\Container\GroupCalendarContainer;
 /**
  * A collection of group calendar containers.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  *
  * @extends AbstractCollection<int, GroupCalendarContainer>
  */

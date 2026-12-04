@@ -22,9 +22,9 @@ use Netresearch\Sdk\CentralStation\Model\Collection\TagCollection;
 /**
  * A person record.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  *
  * @ReplaceProperty("addresses", replaces="addrs")
  * @ReplaceProperty("companyAddresses", replaces="addrs_from_company")
