@@ -17,9 +17,9 @@ use PHPUnit\Framework\TestCase;
 /**
  * Unit test class for the "show" request.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @link    https://www.lufox.de
  */
 class ShowTest extends TestCase
 {

@@ -14,8 +14,8 @@ namespace Netresearch\Sdk\CentralStation\Test\Provider\People;
 /**
  * Class CustomFieldsProvider.
  *
- * @author Rico Sonntag <rico.sonntag@netresearch.de>
- * @link   https://www.netresearch.de/
+ * @author Rico Sonntag <rico.sonntag@lufox.de>
+ * @link   https://www.lufox.de/
  */
 class CustomFieldsProvider
 {

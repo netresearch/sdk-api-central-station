@@ -20,9 +20,9 @@ use Netresearch\Sdk\CentralStation\Test\RequestBuilder\RequestBuilderTestCase;
 /**
  * Class CreateRequestBuilderTest.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @link    https://www.lufox.de
  */
 class CreateRequestBuilderTest extends RequestBuilderTestCase
 {

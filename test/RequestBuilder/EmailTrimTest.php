@@ -25,9 +25,9 @@ use Netresearch\Sdk\CentralStation\RequestBuilder\People\UpdateRequestBuilder as
  * Verifies that every request builder trims the stored e-mail address so it
  * matches the (also trimmed) lookup key and never creates a duplicate contact.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @link    https://www.lufox.de
  */
 class EmailTrimTest extends RequestBuilderTestCase
 {
