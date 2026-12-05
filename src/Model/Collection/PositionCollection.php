@@ -20,7 +20,9 @@ use Netresearch\Sdk\CentralStation\Model\Position;
  * @license Lufox https://www.lufox.de/
  * @link    https://www.lufox.de/
  *
- * @extends AbstractCollection<int, Position>
+ * @template TValue of Position = Position
+ *
+ * @extends AbstractCollection<int, TValue>
  */
 class PositionCollection extends AbstractCollection
 {

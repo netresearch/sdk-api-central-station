@@ -20,7 +20,9 @@ use Netresearch\Sdk\CentralStation\Model\Company;
  * @license Lufox https://www.lufox.de/
  * @link    https://www.lufox.de/
  *
- * @extends AbstractCollection<int, Company>
+ * @template TValue of Company = Company
+ *
+ * @extends AbstractCollection<int, TValue>
  */
 class CompanyCollection extends AbstractCollection
 {

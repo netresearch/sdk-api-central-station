@@ -20,7 +20,9 @@ use Netresearch\Sdk\CentralStation\Model\Tag;
  * @license Lufox https://www.lufox.de/
  * @link    https://www.lufox.de/
  *
- * @extends AbstractCollection<int, Tag>
+ * @template TValue of Tag = Tag
+ *
+ * @extends AbstractCollection<int, TValue>
  */
 class TagCollection extends AbstractCollection
 {
@@ -33,7 +35,6 @@ class TagCollection extends AbstractCollection
      */
     public function hasTag(string $name): bool
     {
-        /** @var Tag $tag */
         foreach ($this as $tag) {
             if ($tag->name === $name) {
                 return true;
